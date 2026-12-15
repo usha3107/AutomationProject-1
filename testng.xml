@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Suite">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="HerokuApp Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.ElementsTest"/>
+            <class name="tests.TableTest"/>
+            <class name="tests.ControlsTest"/>
+            <class name="tests.LogoutTest"/>
+            <class name="tests.DataLoginTest"/>
+            <class name="tests.DataElementsTest"/>
+            <class name="tests.KeyPressTest"/>
+            <class name="tests.InputsTest"/>
+            <class name="tests.DemoFailSkipTest"/>
+        </classes>
+    </test>
+
+</suite>
